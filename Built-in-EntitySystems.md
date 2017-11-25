@@ -19,8 +19,8 @@ class MovementSystem extends IteratingSystem {
 		super(Family.all(PositionComponent, VelocityComponent).get());
 	}
 	protected processEntity(entity: Entity, deltaTime: number): void {
-		let position = entity.get<PositionComponent>(PositionComponent);
-		let velocity = entity.get<SpyComponent>(SpyComponent);
+		let position = entity.get(PositionComponent);
+		let velocity = entity.get(SpyComponent);
 			
 		position.x += velocity.x * deltaTime;
 		position.y += velocity.y * deltaTime;
@@ -67,8 +67,8 @@ Let's say we're writing a `RenderingSystem` that processes entities with a `Rend
 ```typescript
 
 function comparator(a: Entity, b: Entity): number {
-	let ac = a.get<PositionComponent>(PositionComponent);
-	let bc = b.get<PositionComponent>(PositionComponent);
+	let ac = a.get(PositionComponent);
+	let bc = b.get(PositionComponent);
 	if (!ac || !bc)
 		return 0;
 	return ac.z - bc.z;
