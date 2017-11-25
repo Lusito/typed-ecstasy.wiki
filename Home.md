@@ -2,7 +2,7 @@
 
 ## What is typed-ecstasy?
 
-A tiny entity framework written in C++11. It is a port of Ashley from LibGDX.
+A tiny entity framework written in TypeScript. It is a port of Ashley from LibGDX.
 typed-ecstasy is a high-performance entity framework  without the use of black-magic
 and thus making the API easy and transparent to use.
 
@@ -16,8 +16,6 @@ This is a manual, for a comprehensive API reference, check the [official TypeDoc
 
 ## Technical considerations
 
-typed-ecstasy uses a couple of C++11 features, which means you will need a compiler that supports at least C++11.
-
 Thanks to its [Apache 2.0](https://github.com/Lusito/typed-ecstasy/blob/master/LICENSE) license, users have the freedom to use it, modify it and redistribute as they please. Commercial purposes are perfectly allowed.
 
-I ported all of the unit tests from Ashley and added a couple of new ones to ensure good Quality.
+I ported all of the unit tests from Ashley and added a couple of new ones to ensure good quality and code coverage.
