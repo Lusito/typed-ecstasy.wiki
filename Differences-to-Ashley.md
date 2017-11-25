@@ -4,7 +4,7 @@ In TypeScript it's possible to avoid this completely by dynamically adding some 
 So not having these ComponentMappers is not slower in typed-ecstasy. It's just easier to use:
 
 ```typescript
-entity.get<PositionComponent>(PositionComponent);
+entity.get(PositionComponent);
 ```
 
 ## typed-signals vs Ashley Signals & Event Listeners
