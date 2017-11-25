@@ -54,8 +54,8 @@ class MovementSystem extends EntitySystem {
 
 	protected update(deltaTime: number): void {
 		for (let entity: entities) {
-			let position = entity.get(PositionComponent);
-			let velocity = entity.get(VelocityComponent);
+			let position = entity.get<PositionComponent>(PositionComponent);
+			let velocity = entity.get<VelocityComponent>(VelocityComponent);
 			
 			position.x += velocity.x * deltaTime;
 			position.y += velocity.y * deltaTime;

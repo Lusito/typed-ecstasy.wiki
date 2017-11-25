@@ -41,8 +41,8 @@ entity.removeAll(); // remove all components
 Retrieving components can be done as follows.
 
 ```typescript
-let position = entity.get(PositionComponent);
-let velocity = entity.get(VelocityComponent);
+let position = entity.get<PositionComponent>(PositionComponent);
+let velocity = entity.get<VelocityComponent>(VelocityComponent);
 ```
 
 `entity.get(T)` will return `null` if the component does not exist in the entity. You can use `entity.has(T)` to check if the entity has a component of the specified class.
